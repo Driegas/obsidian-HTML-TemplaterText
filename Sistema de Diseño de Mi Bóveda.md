@@ -15,6 +15,7 @@ Este documento es el registro central de todos los formatos personalizados. Sirv
 | <span class="txt-tamano-18">Texto 18px</span> | Texto ligeramente más grande sin convertirlo en título. | `.txt-tamano-18` | `Fmt - Tamaño 18` |
 | <span class="txt-tamano-14">Texto 14px</span> | Texto más compacto para contenido secundario. | `.txt-tamano-14` | `Fmt - Tamaño 14` |
 | <span class="txt-tamano-12">Texto 12px</span> | Texto muy pequeño para notas de apoyo. | `.txt-tamano-12` | `Fmt - Tamaño 12` |
+| Texto sin formato | Quita el envoltorio `<span class="txt-*">...</span>` de un texto ya formateado. | N/A | `Fmt - Quitar formato` |
 
 ## 📚 Diccionario de Propiedades CSS (Referencia)
 
